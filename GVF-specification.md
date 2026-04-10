@@ -11,137 +11,107 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Valid Values:**** ID_i, where 0 < i < inf.
 - ****Format:**** A single value.
 - ****Example:**** ``ID=ID_54;``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # original_mutation_description
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:**** 
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``original_mutation_description=V70del;``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # alias
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:**** 
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``alias=n/a;``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # gene
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:**** 
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``gene=S;``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # gene_name
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:****
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``gene_name=surface glycoprotein gene (SARS-CoV-2);``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # gene_symbol
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:****
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``gene_symbol=s gene (SARS-CoV-2);``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # strand_orientation
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:****
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``strand_orientation=sense strand orientation;``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # gene_orientation
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:****
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``gene_orientation=forward gene orientation;``
+- ****Source file:****
 - ****Source script:****
 
-# # ID
+# # product
 
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
+- ****Required:****
+- ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
-- ****Source script:****
-
-# # ID
-
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
-- ****Source script:****
-
-# # ID
-
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
-- ****Source script:****
-
-# # ID
-
-- ****Required:**** Required
-- ****Standard or custom:**** Standard
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
-- ****Format:**** A single value.
-- ****Example:**** ``ID=ID_54;``
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
 - ****Source script:****
 
 
-original_mutation_description=V70del;
-alias=n/a;gene=S;
-gene_name=surface glycoprotein gene (SARS-CoV-2);
-gene_symbol=s gene (SARS-CoV-2);
-strand_orientation=sense strand orientation;
-gene_orientation=forward gene orientation;
-product=surface glycoprotein;
+
 protein_alias=n/a;
 protein_name=surface glycoprotein (SARS-CoV-2);
 protein_symbol=S protein (SARS-CoV-2);
