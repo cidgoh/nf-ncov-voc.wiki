@@ -111,8 +111,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source script:****
 
 
-protein_alias=n/a;
-# # product
+# # protein_alias
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -120,12 +119,11 @@ protein_alias=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``protein_alias=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-protein_name=surface glycoprotein (SARS-CoV-2);
-# # product
+# # protein_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -133,12 +131,11 @@ protein_name=surface glycoprotein (SARS-CoV-2);
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``protein_name=surface glycoprotein (SARS-CoV-2);``
 - ****Source file:****
 - ****Source script:****
 
-protein_symbol=S protein (SARS-CoV-2);
-# # product
+# # protein_symbol
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -146,12 +143,11 @@ protein_symbol=S protein (SARS-CoV-2);
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``protein_symbol=S protein (SARS-CoV-2);``
 - ****Source file:****
 - ****Source script:****
 
-protein_id=YP_009724390.1;
-# # product
+# # protein_id
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -159,12 +155,11 @@ protein_id=YP_009724390.1;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``protein_id=YP_009724390.1;``
 - ****Source file:****
 - ****Source script:****
 
-alias_protein_id=n/a;
-# # product
+# # alias_protein_id
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -172,7 +167,7 @@ alias_protein_id=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``alias_protein_id=n/a;``
 - ****Source file:****
 - ****Source script:****
 
