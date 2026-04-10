@@ -111,28 +111,278 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source script:****
 
 
-
 protein_alias=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 protein_name=surface glycoprotein (SARS-CoV-2);
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 protein_symbol=S protein (SARS-CoV-2);
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 protein_id=YP_009724390.1;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 alias_protein_id=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 locus_tag=GU280_gp02;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 ps_filter=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 ps_exc=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 mat_pep=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 mat_pep_desc=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 mat_pep_acc=n/a;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 ro=0;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 ao=5;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 dp=5;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 sample_size=6;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 Reference_seq=ATACATG;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 Variant_seq=A;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 nt_name=g.204_209delACATGT;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 aa_name=p.H69_V70del;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 hgvs_nt=NC_045512.2(GU280_gp02):g.204_209del;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
+
 hgvs_aa=YP_009724390.1:p.His69_Val70del;
+# # product
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``product=surface glycoprotein;``
+- ****Source file:****
+- ****Source script:****
 hgvs_alias=n/a;
 heterozygosity=n/a;
 vcf_gene=S;
