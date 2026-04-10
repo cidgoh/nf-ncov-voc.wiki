@@ -1,0 +1,3 @@
+**UNDER DEVELOPMENT - DRAFT**
+
+The GVF file produced by nf-ncov-voc follows the standard Genome Variation Format 1.10 specification available at https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md. In addition, the `Attributes` column (Column 9) contains several key-value pairs that are custom to the nf-ncov-voc workflow. This page describes all the standard and custom keys found in the `Attributes` column of the output GVF, and what their permissible values are.
