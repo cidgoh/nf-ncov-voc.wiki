@@ -171,8 +171,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-locus_tag=GU280_gp02;
-# # product
+# # locus_tag
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -180,12 +179,11 @@ locus_tag=GU280_gp02;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``locus_tag=GU280_gp02;``
 - ****Source file:****
 - ****Source script:****
 
-ps_filter=n/a;
-# # product
+# # ps_filter
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -193,12 +191,12 @@ ps_filter=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``ps_filter=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-ps_exc=n/a;
-# # product
+
+# # ps_exc
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -206,12 +204,11 @@ ps_exc=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``ps_exc=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-mat_pep=n/a;
-# # product
+# # mat_pep
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -219,12 +216,11 @@ mat_pep=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``mat_pep=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-mat_pep_desc=n/a;
-# # product
+# # mat_pep_desc
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -232,12 +228,11 @@ mat_pep_desc=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``mat_pep_desc=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-mat_pep_acc=n/a;
-# # product
+# # mat_pep_acc
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -245,7 +240,7 @@ mat_pep_acc=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``mat_pep_acc=n/a;``
 - ****Source file:****
 - ****Source script:****
 
