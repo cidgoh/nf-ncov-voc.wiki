@@ -13,7 +13,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Valid Values:**** `ID_i`, where i is an integer > 0.
 - ****Format:**** A single value.
 - ****Example:**** ``ID=ID_54;``
-- ****Source file:**** None
+- ****Source file:**** None--automatically assigned by the workflow.
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
 
 ## original_mutation_description - CHECK SCRIPT SOURCE
