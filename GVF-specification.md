@@ -50,15 +50,16 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 
 ## gene
 
-- ****Required:**** 
+- ****Required:**** Required
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** All mutations
+- ****Description:**** The gene symbol, or the word "intergenic" if the mutation falls outside of a reading frame
+- ****Valid Values:**** The gene symbol from Genbank.
+- ****Null Values:**** ``intergenic``
+- ****Format:**** A single value.
 - ****Example:**** ``gene=S;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** ``gene`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene_name
 
