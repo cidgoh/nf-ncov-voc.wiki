@@ -8,13 +8,13 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 
 - ****Required:**** Required
 - ****Standard or custom:**** Standard
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** ID_i, where 0 < i < inf.
+- ****Scope:**** Mutation
+- ****Description:**** An identifier required by the [GVF standard](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md). In VIRUS-MVP, rows with the same value for [Name](#Name) get the same ID.
+- ****Valid Values:**** `ID_i`, where i is an integer > 0.
 - ****Format:**** A single value.
 - ****Example:**** ``ID=ID_54;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** None
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
 
 ## original_mutation_description
 
