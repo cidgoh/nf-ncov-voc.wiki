@@ -11,6 +11,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Scope:**** Mutation
 - ****Description:**** An identifier required by the [GVF standard](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md). In VIRUS-MVP, GVF rows with the same value for `Name` get the same ID.
 - ****Valid Values:**** `ID_i`, where i is an integer > 0.
+- ****Null Values:**** None.
 - ****Format:**** A single value.
 - ****Example:**** ``ID=ID_54;``
 - ****Source file:**** None--automatically assigned by the workflow.
@@ -23,6 +24,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Scope:**** Mutation
 - ****Description:**** A sequence datum which describes a mutation, written in the user's own notation.
 - ****Valid Values:**** Any string.
+- ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Examples:**** 
 ``original_mutation_description=V70del;``
@@ -35,15 +37,16 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 
 ## alias
 
-- ****Required:**** 
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``alias=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** SARS-CoV-2 ORF1ab mutations
+- ****Description:**** Specific to Orf1ab mutations in SARS-CoV-2. Mutation names are reindexed according to the amino acid position of each nonstructural protein being "1".
+- ****Valid Values:**** One-letter mutation names.
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value.
+- ****Example:**** ``original_mutation_description=T6891T;alias=T93T;``
+- ****Source file:**** ``aa_start`` in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), reindexed using regex functions in `add_alias_names()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene
 
