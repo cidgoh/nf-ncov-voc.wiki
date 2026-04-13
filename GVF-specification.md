@@ -9,7 +9,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Required:**** Required
 - ****Standard or custom:**** Standard
 - ****Scope:**** Mutation
-- ****Description:**** An identifier required by the [GVF standard](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md). In VIRUS-MVP, GVF rows with the same value for `Name` get the same ID.
+- ****Description:**** An identifier required by the [GVF standard](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md). In VIRUS-MVP, GVF rows with the same value for `original_mutation_description` get the same ID.
 - ****Valid Values:**** `ID_i`, where i is an integer > 0.
 - ****Null Values:**** None.
 - ****Format:**** A single value.
