@@ -61,17 +61,19 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Source file:**** ``gene`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
-## gene_name
+## gene_name - SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196
 
-- ****Required:****
+- ****Required:**** Optional 
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Mutation
+- ****Description:**** The ontologized gene name.
+- ****Valid Values:**** "[gene name] ([organism])"
+- ****Null Values:**** UNDER DEVELOPMENT - TBA
+- ****Format:**** A string value.
 - ****Example:**** ``gene_name=surface glycoprotein gene (SARS-CoV-2);``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** ``gene_name`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
+
 
 ## gene_symbol
 
