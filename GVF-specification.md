@@ -363,11 +363,71 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
 - ****Source file:****
 - ****Source script:****
+
 hgvs_alias=n/a;
+# # hgvs_aa
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Source file:****
+- ****Source script:****
+
 heterozygosity=n/a;
+# # hgvs_aa
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Source file:****
+- ****Source script:****
+
 vcf_gene=S;
+# # hgvs_aa
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Source file:****
+- ****Source script:****
+
 mutation_type=n/a;
+# # hgvs_aa
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Source file:****
+- ****Source script:****
+
 viral_lineage=XEL.1;
+# # hgvs_aa
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Source file:****
+- ****Source script:****
 clade=n/a;
 multi_aa_name=H69_V70del;
 multiaa_comb_mutation=H69del;
