@@ -2,7 +2,7 @@
 
 The GVF file produced by nf-ncov-voc follows the standard Genome Variation Format 1.10 specification available at https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md. In addition, the `Attributes` column (Column 9) contains several key-value pairs that are custom to the nf-ncov-voc workflow. This page describes all the standard and custom keys found in the `Attributes` column of the output GVF, and what their permissible values are.
 
-# # ID
+## ID
 
 - ****Required:**** Required
 - ****Standard or custom:**** Standard
@@ -14,7 +14,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # original_mutation_description
+## original_mutation_description
 
 - ****Required:**** 
 - ****Standard or custom:**** Custom
@@ -26,7 +26,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # alias
+## alias
 
 - ****Required:**** 
 - ****Standard or custom:**** Custom
@@ -38,7 +38,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # gene
+## gene
 
 - ****Required:**** 
 - ****Standard or custom:**** Custom
@@ -50,7 +50,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # gene_name
+## gene_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -62,7 +62,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # gene_symbol
+## gene_symbol
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -74,7 +74,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # strand_orientation
+## strand_orientation
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -86,7 +86,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # gene_orientation
+## gene_orientation
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -98,7 +98,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # product
+## product
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -111,7 +111,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source script:****
 
 
-# # protein_alias
+## protein_alias
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -123,7 +123,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # protein_name
+## protein_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -135,7 +135,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # protein_symbol
+## protein_symbol
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -147,7 +147,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # protein_id
+## protein_id
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -159,7 +159,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # alias_protein_id
+## alias_protein_id
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -171,7 +171,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # locus_tag
+## locus_tag
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -183,7 +183,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # ps_filter
+## ps_filter
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -196,7 +196,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source script:****
 
 
-# # ps_exc
+## ps_exc
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -208,7 +208,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # mat_pep
+## mat_pep
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -220,7 +220,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # mat_pep_desc
+## mat_pep_desc
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -232,7 +232,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # mat_pep_acc
+## mat_pep_acc
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -244,7 +244,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # ro
+## ro
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -256,7 +256,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # ao
+## ao
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -268,7 +268,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # dp
+## dp
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -280,7 +280,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # sample_size
+## sample_size
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -292,7 +292,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # Reference_seq
+## Reference_seq
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -304,7 +304,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # Variant_seq
+## Variant_seq
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -316,7 +316,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # nt_name
+## nt_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -328,7 +328,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # aa_name
+## aa_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -340,7 +340,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-# # hgvs_nt
+## hgvs_nt
 
 - ****Required:****
 - ****Standard or custom:**** Custom
