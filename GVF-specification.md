@@ -364,8 +364,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-hgvs_alias=n/a;
-# # hgvs_aa
+# # hgvs_alias
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -373,12 +372,11 @@ hgvs_alias=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Example:**** ``hgvs_alias=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-heterozygosity=n/a;
-# # hgvs_aa
+# # heterozygosity
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -386,12 +384,11 @@ heterozygosity=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Example:**** ``heterozygosity=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-vcf_gene=S;
-# # hgvs_aa
+# # vcf_gene
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -399,12 +396,11 @@ vcf_gene=S;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Example:**** ``vcf_gene=S;``
 - ****Source file:****
 - ****Source script:****
 
-mutation_type=n/a;
-# # hgvs_aa
+# # mutation_type
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -412,12 +408,11 @@ mutation_type=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Example:**** ``mutation_type=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-viral_lineage=XEL.1;
-# # hgvs_aa
+# # viral_lineage
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -425,23 +420,184 @@ viral_lineage=XEL.1;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
+- ****Example:**** ``viral_lineage=XEL.1;``
 - ****Source file:****
 - ****Source script:****
+
 clade=n/a;
+# # viral_lineage
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Source file:****
+- ****Source script:****
+
 multi_aa_name=H69_V70del;
+# # viral_lineage
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Source file:****
+- ****Source script:****
+
 multiaa_comb_mutation=H69del;
+# # viral_lineage
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Source file:****
+- ****Source script:****
+
 alternate_frequency=1.0;
-measured_variant_functional_effect=antibody epitope effects;
-inferred_variant_functional_effect=n/a;
-viral_life_cycle_functional_effect=n/a;
-author=Shen;
-publication_year=2021;
-DOI=doi:10.1101/2021.01.27.428516;
-PMID=pmid:33532764;
-URL=https://doi.org/10.1101/2021.01.27.428516;
-peer_review_status=False;
-citation=Shen et al. (2021);
+# # viral_lineage
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Source file:****
+- ****Source script:****
+
+
+# # measured_variant_functional_effect
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``measured_variant_functional_effect=antibody epitope effects;``
+- ****Source file:****
+- ****Source script:****
+
+# # inferred_variant_functional_effect
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``inferred_variant_functional_effect=n/a;``
+- ****Source file:****
+- ****Source script:****
+
+# # viral_life_cycle_functional_effect
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``viral_life_cycle_functional_effect=n/a;``
+- ****Source file:****
+- ****Source script:****
+
+# # author
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``author=Shen;``
+- ****Source file:****
+- ****Source script:****
+
+# # publication_year
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``publication_year=2021;``
+- ****Source file:****
+- ****Source script:****
+
+
+# # DOI
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``DOI=doi:10.1101/2021.01.27.428516;``
+- ****Source file:****
+- ****Source script:****
+
+# # PMID
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``PMID=pmid:33532764;``
+- ****Source file:****
+- ****Source script:****
+
+# # URL
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``URL=https://doi.org/10.1101/2021.01.27.428516;``
+- ****Source file:****
+- ****Source script:****
+
+# # peer_review_status
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``peer_review_status=False;``
+- ****Source file:****
+- ****Source script:****
+
+# # citation
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``citation=Shen et al. (2021);``
+- ****Source file:****
+- ****Source script:****
+
 comb_mutation=n/a;
 variant_functional_effect_description=Reduction in neutralization by mAbs COVA2-15 (~9x), B38 (~14x), S309 (~190x) by this B.1.1.7 pseudotyped virus model.;
 mutation_functional_annotation_resource=Pokay;
