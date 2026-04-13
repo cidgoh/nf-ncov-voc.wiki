@@ -244,8 +244,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-ro=0;
-# # product
+# # ro
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -253,12 +252,11 @@ ro=0;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``ro=0;``
 - ****Source file:****
 - ****Source script:****
 
-ao=5;
-# # product
+# # ao
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -266,12 +264,11 @@ ao=5;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``ao=5;``
 - ****Source file:****
 - ****Source script:****
 
-dp=5;
-# # product
+# # dp
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -279,12 +276,11 @@ dp=5;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``dp=5;``
 - ****Source file:****
 - ****Source script:****
 
-sample_size=6;
-# # product
+# # sample_size
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -292,12 +288,11 @@ sample_size=6;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``sample_size=6;``
 - ****Source file:****
 - ****Source script:****
 
-Reference_seq=ATACATG;
-# # product
+# # Reference_seq
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -305,12 +300,11 @@ Reference_seq=ATACATG;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``Reference_seq=ATACATG;``
 - ****Source file:****
 - ****Source script:****
 
-Variant_seq=A;
-# # product
+# # Variant_seq
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -318,12 +312,11 @@ Variant_seq=A;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``Variant_seq=A;``
 - ****Source file:****
 - ****Source script:****
 
-nt_name=g.204_209delACATGT;
-# # product
+# # nt_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -331,12 +324,11 @@ nt_name=g.204_209delACATGT;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``nt_name=g.204_209delACATGT;``
 - ****Source file:****
 - ****Source script:****
 
-aa_name=p.H69_V70del;
-# # product
+# # aa_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -344,12 +336,11 @@ aa_name=p.H69_V70del;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``aa_name=p.H69_V70del;``
 - ****Source file:****
 - ****Source script:****
 
-hgvs_nt=NC_045512.2(GU280_gp02):g.204_209del;
-# # product
+# # hgvs_nt
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -357,12 +348,11 @@ hgvs_nt=NC_045512.2(GU280_gp02):g.204_209del;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``hgvs_nt=NC_045512.2(GU280_gp02):g.204_209del;``
 - ****Source file:****
 - ****Source script:****
 
-hgvs_aa=YP_009724390.1:p.His69_Val70del;
-# # product
+# # hgvs_aa
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -370,7 +360,7 @@ hgvs_aa=YP_009724390.1:p.His69_Val70del;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``product=surface glycoprotein;``
+- ****Example:**** ``hgvs_aa=YP_009724390.1:p.His69_Val70del;``
 - ****Source file:****
 - ****Source script:****
 hgvs_alias=n/a;
