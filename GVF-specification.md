@@ -40,8 +40,8 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
 - ****Scope:**** SARS-CoV-2 ORF1ab mutations
-- ****Description:**** Specific to Orf1ab mutations in SARS-CoV-2. Mutation names are reindexed according to the amino acid position of each nonstructural protein being "1".
-- ****Valid Values:**** One-letter mutation names.
+- ****Description:**** Specific to Orf1ab mutations in SARS-CoV-2. Amino acid mutation names are reindexed according to the amino acid position of each nonstructural protein being "1".
+- ****Valid Values:**** One-letter amino acid mutation names.
 - ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``original_mutation_description=T6891T;alias=T93T;``
@@ -171,15 +171,15 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 
 ## alias_protein_id
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
+- ****Scope:**** SARS-CoV-2 ORF1ab mutations
+- ****Description:**** The NCBI Reference Sequence for a nonstructural protein in ORF1ab (SARS-CoV-2).
 - ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``alias_protein_id=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Format:**** A single value.
+- ****Example:**** ``alias_protein_id=YP_009725311.1;``
+- ****Source file:**** ``protein_id`` for nsp records in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `add_alias_names()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## locus_tag
 
