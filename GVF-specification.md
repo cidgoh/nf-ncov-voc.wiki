@@ -58,7 +58,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Null Values:**** ``intergenic``
 - ****Format:**** A single value.
 - ****Example:**** ``gene=S;``
-- ****Source file:**** ``gene`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source file:**** ``gene`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene_name - SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196
@@ -71,7 +71,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Null Values:**** UNDER DEVELOPMENT - TBA
 - ****Format:**** A string value.
 - ****Example:**** ``gene_name=surface glycoprotein gene (SARS-CoV-2);``
-- ****Source file:**** ``gene_name`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
+- ****Source file:**** ``gene_name`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene_symbol - SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196
@@ -84,7 +84,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Null Values:**** UNDER DEVELOPMENT - TBA
 - ****Format:**** A string value.
 - ****Example:**** ``gene_symbol=s gene (SARS-CoV-2);``
-- ****Source file:**** ``gene_symbol`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
+- ****Source file:**** ``gene_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
@@ -98,7 +98,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Null Values:**** UNDER DEVELOPMENT - TBA
 - ****Format:**** A string value.
 - ****Example:**** ``strand_orientation=sense strand orientation;``
-- ****Source file:**** ``strand_orientation`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
+- ****Source file:**** ``strand_orientation`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
@@ -112,7 +112,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Null Values:**** UNDER DEVELOPMENT - TBA
 - ****Format:**** A string value.
 - ****Example:**** ``gene_orientation=forward gene orientation;``
-- ****Source file:**** ``gene_orientation`` in in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
+- ****Source file:**** ``gene_orientation`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
