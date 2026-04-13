@@ -789,7 +789,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Source file:****
 - ****Source script:****
 
-# # DrugBank_Accession_Number
+## DrugBank_Accession_Number
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -801,7 +801,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Source file:****
 - ****Source script:****
 
-# # Antibody_Registry_ID
+## Antibody_Registry_ID
 
 - ****Required:****
 - ****Standard or custom:**** Custom
