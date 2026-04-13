@@ -16,7 +16,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Source file:**** None--automatically assigned by the workflow.
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
 
-## original_mutation_description - CHECK SCRIPT SOURCE
+## original_mutation_description ****- BUG: SEE https://github.com/cidgoh/nf-ncov-voc/issues/205****
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
@@ -29,8 +29,8 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 ``original_mutation_description=C3563S;``,
 ``original_mutation_description=12-bp deletion in E at position 54647;``,
 ``original_mutation_description=D to G substitution at amino acid 614;``
-- ****Source file:**** VCF & functional annotation TSV
-- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
+- ****Source file:**** VCF, derived from ``Amino_Acid_Change`` in the INFO column computed by SnpEFF (BUG) 
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) (BUG)
 
 
 ## alias
