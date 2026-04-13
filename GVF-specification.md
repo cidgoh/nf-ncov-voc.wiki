@@ -16,17 +16,22 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Source file:**** None
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
 
-## original_mutation_description
+## original_mutation_description - CHECK SCRIPT SOURCE
 
-- ****Required:**** 
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``original_mutation_description=V70del;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Mutation
+- ****Description:**** A sequence datum which describes a mutation, written in the user's own notation.
+- ****Valid Values:**** Any string.
+- ****Format:**** A single value.
+- ****Examples:**** 
+``original_mutation_description=V70del;``
+``original_mutation_description=C3563S;``,
+``original_mutation_description=12-bp deletion in E at position 54647;``,
+``original_mutation_description=D to G substitution at amino acid 614;``
+- ****Source file:**** VCF & functional annotation TSV
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
+
 
 ## alias
 
