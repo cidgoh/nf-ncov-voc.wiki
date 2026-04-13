@@ -176,6 +176,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Scope:**** SARS-CoV-2 ORF1ab mutations
 - ****Description:**** The RefSeq accession number for a nonstructural protein in ORF1ab (SARS-CoV-2).
 - ****Valid Values:**** Any of the `\protein_id` values for nsps in [ORF1ab](https://www.ncbi.nlm.nih.gov/protein/YP_009724389.1)
+- ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``alias_protein_id=YP_009725311.1;``
 - ****Source file:**** ``protein_id`` for nsp records in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
