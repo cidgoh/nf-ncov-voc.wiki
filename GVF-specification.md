@@ -52,7 +52,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 
 - ****Required:**** Required
 - ****Standard or custom:**** Custom
-- ****Scope:**** All mutations
+- ****Scope:**** Mutation
 - ****Description:**** The gene symbol, or the word "intergenic" if the mutation falls outside of a reading frame
 - ****Valid Values:**** The gene symbol from Genbank.
 - ****Null Values:**** ``intergenic``
