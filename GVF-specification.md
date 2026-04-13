@@ -424,8 +424,7 @@ The GVF file produced by nf-ncov-voc follows the standard Genome Variation Forma
 - ****Source file:****
 - ****Source script:****
 
-clade=n/a;
-# # viral_lineage
+# # clade
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -433,12 +432,11 @@ clade=n/a;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Example:**** ``clade=n/a;``
 - ****Source file:****
 - ****Source script:****
 
-multi_aa_name=H69_V70del;
-# # viral_lineage
+# # multi_aa_name
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -446,12 +444,11 @@ multi_aa_name=H69_V70del;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Example:**** ``multi_aa_name=H69_V70del;``
 - ****Source file:****
 - ****Source script:****
 
-multiaa_comb_mutation=H69del;
-# # viral_lineage
+# # multiaa_comb_mutation
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -459,12 +456,11 @@ multiaa_comb_mutation=H69del;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Example:**** ``multiaa_comb_mutation=H69del;``
 - ****Source file:****
 - ****Source script:****
 
-alternate_frequency=1.0;
-# # viral_lineage
+# # alternate_frequency
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -472,7 +468,7 @@ alternate_frequency=1.0;
 - ****Description:****
 - ****Valid Values:**** 
 - ****Format:**** 
-- ****Example:**** ``viral_lineage=XEL.1;``
+- ****Example:**** ``alternate_frequency=1.0;``
 - ****Source file:****
 - ****Source script:****
 
@@ -598,21 +594,222 @@ alternate_frequency=1.0;
 - ****Source file:****
 - ****Source script:****
 
-comb_mutation=n/a;
-variant_functional_effect_description=Reduction in neutralization by mAbs COVA2-15 (~9x), B38 (~14x), S309 (~190x) by this B.1.1.7 pseudotyped virus model.;
-mutation_functional_annotation_resource=Pokay;
-functional_annotation_resource=Pokay;
-curator=Paul Gordon;
-clade_defining=True;
-variant=Omicron;
-variant_type=VOC;
-voi_designation_date=n/a;
-voc_designation_date=26-Nov-2021;
-vum_designation_date=24-Nov-2021;
-status=actively_circulating;
-organism=Severe acute respiratory syndrome coronavirus 2;
-reference_accession=NC_045512.2;
-reference_database_name=RefSeq;
+# # comb_mutation
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``comb_mutation=n/a;``
+- ****Source file:****
+- ****Source script:****
+
+# # variant_functional_effect_description
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``variant_functional_effect_description=Reduction in neutralization by mAbs COVA2-15 (~9x), B38 (~14x), S309 (~190x) by this B.1.1.7 pseudotyped virus model.;``
+- ****Source file:****
+- ****Source script:****
+
+# # mutation_functional_annotation_resource
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``mutation_functional_annotation_resource=Pokay;``
+- ****Source file:****
+- ****Source script:****
+
+# # functional_annotation_resource
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``functional_annotation_resource=Pokay;``
+- ****Source file:****
+- ****Source script:****
+
+# # curator
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``curator=Paul Gordon;``
+- ****Source file:****
+- ****Source script:****
+
+# # clade_defining
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``clade_defining=True;``
+- ****Source file:****
+- ****Source script:****
+
+# # variant
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``variant=Omicron;``
+- ****Source file:****
+- ****Source script:****
+
+# # variant_type
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``variant_type=VOC;``
+- ****Source file:****
+- ****Source script:****
+
+# # voi_designation_date
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``voi_designation_date=n/a;``
+- ****Source file:****
+- ****Source script:****
+
+# # voc_designation_date
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``voc_designation_date=26-Nov-2021;``
+- ****Source file:****
+- ****Source script:****
+
+# # vum_designation_date
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``vum_designation_date=24-Nov-2021;``
+- ****Source file:****
+- ****Source script:****
+
+# # status
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``status=actively_circulating;``
+- ****Source file:****
+- ****Source script:****
+
+# # organism
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``organism=Severe acute respiratory syndrome coronavirus 2;``
+- ****Source file:****
+- ****Source script:****
+
+
+# # reference_accession
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``citation=reference_accession=NC_045512.2;``
+- ****Source file:****
+- ****Source script:****
+
+# # reference_database_name
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``reference_database_name=RefSeq;``
+- ****Source file:****
+- ****Source script:****
+
 CVX_code=n/a;
+# # citation
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``citation=Shen et al. (2021);``
+- ****Source file:****
+- ****Source script:****
+
 DrugBank_Accession_Number=n/a;
+# # citation
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``citation=Shen et al. (2021);``
+- ****Source file:****
+- ****Source script:****
+
 Antibody_Registry_ID=n/a;
+# # citation
+
+- ****Required:****
+- ****Standard or custom:**** Custom
+- ****Scope:**** 
+- ****Description:****
+- ****Valid Values:**** 
+- ****Format:**** 
+- ****Example:**** ``citation=Shen et al. (2021);``
+- ****Source file:****
+- ****Source script:****
