@@ -98,10 +98,10 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Standard or custom:**** Custom
 - ****Scope:**** Gene
 - ****Description:**** The ontologized term for strand orientation.
-- ****Valid Values:**** `sense strand orientation`, `antisense strand orientation`
+- ****Valid Values:**** `sense strand orientation [GENEPIO:0700002]`, `antisense strand orientation [GENEPIO:0700003]`
 - ****Null Values:**** `n/a`
 - ****Format:**** A string value.
-- ****Example:**** ``strand_orientation=sense strand orientation;``
+- ****Example:**** ``strand_orientation=sense strand orientation [GENEPIO:0700002];``
 - ****Source file:**** ``strand_orientation`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
@@ -113,10 +113,10 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Standard or custom:**** Custom
 - ****Scope:**** Gene
 - ****Description:**** The ontologized term for gene orientation.
-- ****Valid Values:**** `forward gene orientation`, `reverse gene orientation`
-- ****Null Values:**** _UNDER DEVELOPMENT - TBA_
+- ****Valid Values:**** `forward gene orientation [GENEPIO:0700004]`, `reverse gene orientation [GENEPIO:0700005]`
+- ****Null Values:**** `n/a`
 - ****Format:**** A string value.
-- ****Example:**** ``gene_orientation=forward gene orientation;``
+- ****Example:**** ``gene_orientation=forward gene orientation [GENEPIO:0700004];``
 - ****Source file:**** ``gene_orientation`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
