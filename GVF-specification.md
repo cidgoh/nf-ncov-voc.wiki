@@ -99,7 +99,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Scope:**** Gene
 - ****Description:**** The ontologized term for strand orientation.
 - ****Valid Values:**** `sense strand orientation`, `antisense strand orientation`
-- ****Null Values:**** _UNDER DEVELOPMENT - TBA_
+- ****Null Values:**** `n/a`
 - ****Format:**** A string value.
 - ****Example:**** ``strand_orientation=sense strand orientation;``
 - ****Source file:**** ``strand_orientation`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
@@ -149,27 +149,29 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 
 ## protein_name
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``protein_name=surface glycoprotein (SARS-CoV-2);``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Protein
+- ****Description:**** The ontologized protein name.
+- ****Valid Values:**** "protein name (organism) [URI]"
+- ****Null Values:**** `n/a`
+- ****Format:**** A string value.
+- ****Example:**** ``protein_name=surface glycoprotein (SARS-CoV-2) [GENEPIO:0101144];``
+- ****Source file:**** ``product`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## protein_symbol
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``protein_symbol=S protein (SARS-CoV-2);``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Protein
+- ****Description:**** The ontologized protein symbol.
+- ****Valid Values:**** "protein symbol (organism) [URI]"
+- ****Null Values:**** `n/a`
+- ****Format:**** A string value.
+- ****Example:**** ``protein_symbol=S protein (SARS-CoV-2) [GENEPIO:0101145];``
+- ****Source file:**** ``product`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## protein_id
 
