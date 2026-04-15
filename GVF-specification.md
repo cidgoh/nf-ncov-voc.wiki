@@ -157,7 +157,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Null Values:**** `n/a`
 - ****Format:**** A string value.
 - ****Example:**** ``protein_name=surface glycoprotein (SARS-CoV-2) [GENEPIO:0101144];``
-- ****Source file:**** ``product`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source file:**** ``protein_name`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## protein_symbol
@@ -170,7 +170,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Null Values:**** `n/a`
 - ****Format:**** A string value.
 - ****Example:**** ``protein_symbol=S protein (SARS-CoV-2) [GENEPIO:0101145];``
-- ****Source file:**** ``product`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source file:**** ``protein_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## protein_id
@@ -182,8 +182,9 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Valid Values:**** 
 - ****Format:**** 
 - ****Example:**** ``protein_id=YP_009724390.1;``
-- ****Source file:****
-- ****Source script:****
+``protein_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
+
 
 ## alias_protein_id
 
@@ -195,7 +196,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``alias_protein_id=YP_009725311.1;``
-- ****Source file:**** ``protein_id`` for nsp records in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
+- ****Source file:**** ``alias_protein_id`` for nsp records in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `add_alias_names()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## locus_tag
