@@ -69,10 +69,10 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Standard or custom:**** Custom
 - ****Scope:**** Gene
 - ****Description:**** The ontologized gene name.
-- ****Valid Values:**** "[gene name] ([organism])"
-- ****Null Values:**** _UNDER DEVELOPMENT - TBA_
+- ****Valid Values:**** "gene name (organism) [URI]"
+- ****Null Values:**** `n/a`
 - ****Format:**** A string value.
-- ****Example:**** ``gene_name=surface glycoprotein gene (SARS-CoV-2);``
+- ****Example:**** ``gene_name=surface glycoprotein gene (SARS-CoV-2) [GENEPIO:0101142];``
 - ****Source file:**** ``gene_name`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
@@ -83,10 +83,10 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Standard or custom:**** Custom
 - ****Scope:**** Gene
 - ****Description:**** The ontologized gene symbol.
-- ****Valid Values:**** "[gene symbol] ([organism])"
-- ****Null Values:****_ UNDER DEVELOPMENT - TBA_
+- ****Valid Values:**** "gene name (organism) [URI]"
+- ****Null Values:**** `n/a`
 - ****Format:**** A string value.
-- ****Example:**** ``gene_symbol=s gene (SARS-CoV-2);``
+- ****Example:**** ``gene_symbol=s gene (SARS-CoV-2) [GENEPIO:0101143];``
 - ****Source file:**** ``gene_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==gene``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
