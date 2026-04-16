@@ -32,7 +32,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/205</span>_
 ``original_mutation_description=C3563S;``,
 ``original_mutation_description=12-bp deletion in E at position 54647;``,
 ``original_mutation_description=D to G substitution at amino acid 614;``
-- ****Source file:**** VCF, derived from ``Amino_Acid_Change`` in the INFO column computed by SnpEFF _(BUG - SHOULD BE FROM FUNCTIONAL ANNOTATION TSV)_
+- ****Source file:**** VCF, derived from ``HGVS.c | HGVS.p`` in the `ANN` column computed by SnpEFF. Equivalent to the GVF keys `aa_name` with 'p.' removed, or `nt_name` if `aa_name=n/a`. _(BUG - SHOULD BE FROM FUNCTIONAL ANNOTATION TSV)_
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) _(BUG - SHOULD BE FROM [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py))_
 
 
