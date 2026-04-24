@@ -18,20 +18,17 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py)
 
 ## original_mutation_description 
-_SEE https://github.com/cidgoh/nf-ncov-voc/issues/205</span>_
+_Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-voc/issues/205</span>_
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
 - ****Scope:**** Mutation
-- ****Description:**** A sequence datum which describes a mutation, written in the user's own notation.
-- ****Valid Values:**** Any string.
+- ****Description:**** A sequence datum which describes a mutation.
+- ****Valid Values:**** Nucleotide or amino acid mutation names using one-letter amino acid codes.
 - ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Examples:**** 
-``original_mutation_description=V70del;``
-``original_mutation_description=C3563S;``,
-``original_mutation_description=12-bp deletion in E at position 54647;``,
-``original_mutation_description=D to G substitution at amino acid 614;``
+``original_mutation_description=H371H;``
 - ****Source file:**** VCF, derived from ``HGVS.c | HGVS.p`` in the `ANN` column computed by SnpEFF. Equivalent to the GVF keys `aa_name` with 'p.' removed, or `nt_name` if `aa_name=n/a`. _(BUG - SHOULD BE FROM FUNCTIONAL ANNOTATION TSV)_
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) _(BUG - SHOULD BE FROM [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py))_
 
@@ -40,13 +37,15 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/205</span>_
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** SARS-CoV-2 ORF1ab mutations
-- ****Description:**** Specific to Orf1ab mutations in SARS-CoV-2. Amino acid mutation names are reindexed according to the amino acid position of each nonstructural protein being "1".
+- ****Scope:**** SARS-CoV-2 ORF1ab mutations, influenza HA mutations, any other mutations belonging to a mature peptide
+- ****Description:**** Amino acid mutation names for mutations within a mature peptide are reindexed according to the start position of each mature peptide being "1".
 - ****Valid Values:**** One-letter amino acid mutation names.
 - ****Null Values:**** `n/a`
 - ****Format:**** A single value.
-- ****Example:**** ``original_mutation_description=T6891T;alias=T93T;``
-- ****Source file:**** ``aa_start`` in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
+- ****Examples:**** 
+``original_mutation_description=T6891T;alias=T93T;``,
+``original_mutation_description=Q563Q;alias=Q217Q;``
+- ****Source file:**** ``aa_start`` from the respective ``virus_geneCoordinates`` JSON file for a given virus (eg. [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)); only mutations with ``'mat_pep'!='n/a'`` in the GVF are assigned an ``alias`` value.
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), reindexed using regex functions in `add_alias_names()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene
@@ -63,7 +62,6 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/205</span>_
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene_name
-_SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196_
 
 - ****Required:**** Optional 
 - ****Standard or custom:**** Custom
@@ -77,7 +75,6 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 ## gene_symbol
-_SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196_
 
 - ****Required:**** Optional 
 - ****Standard or custom:**** Custom
@@ -92,7 +89,6 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 
 
 ## strand_orientation
-_SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196_
 
 - ****Required:**** Optional 
 - ****Standard or custom:**** Custom
@@ -107,7 +103,6 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 
 
 ## gene_orientation
-_SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cidgoh/nf-ncov-voc/issues/196_
 
 - ****Required:**** Optional 
 - ****Standard or custom:**** Custom
@@ -121,7 +116,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
-## product
+## product - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -135,7 +130,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
-## protein_alias
+## protein_alias - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -173,14 +168,14 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:**** ``protein_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
-## protein_id
+## protein_id - to do
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Amino acid mutations
+- ****Description:**** The RefSeq accession number for the protein a mutation is found in.
+- ****Valid Values:**** - to do
+- ****Format:**** A single value.
 - ****Example:**** ``protein_id=YP_009724390.1;``
 ``protein_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
@@ -190,28 +185,28 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** SARS-CoV-2 ORF1ab mutations
-- ****Description:**** The RefSeq accession number for a nonstructural protein in ORF1ab (SARS-CoV-2).
-- ****Valid Values:**** Any of the `\protein_id` values for nsps in [ORF1ab](https://www.ncbi.nlm.nih.gov/protein/YP_009724389.1)
+- ****Scope:**** Mutations belonging to a mature peptide.
+- ****Description:**** The RefSeq accession number for a nonstructural protein in ORF1ab (SARS-CoV-2), HA (Influenza A) or a mature peptide in another viral genome.
+- ****Valid Values:**** Any of the `\protein_id` values for ``mat_peptide`` regions, eg. nsps in [ORF1ab](https://www.ncbi.nlm.nih.gov/protein/YP_009724389.1) or the equivalents for another virus.
 - ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``alias_protein_id=YP_009725311.1;``
 - ****Source file:**** ``alias_protein_id`` for nsp records in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `add_alias_names()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
-## locus_tag
+## locus_tag - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
 - ****Scope:**** 
-- ****Description:****
+- ****Description:**** 
 - ****Valid Values:**** 
 - ****Format:**** 
 - ****Example:**** ``locus_tag=GU280_gp02;``
 - ****Source file:****
 - ****Source script:****
 
-## ps_filter
+## ps_filter - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -224,7 +219,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:****
 
 
-## ps_exc
+## ps_exc - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -236,7 +231,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## mat_pep
+## mat_pep - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -248,7 +243,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## mat_pep_desc
+## mat_pep_desc - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -260,7 +255,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## mat_pep_acc
+## mat_pep_acc - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -272,7 +267,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## ro
+## ro - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -284,7 +279,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## ao
+## ao - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -296,7 +291,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## dp
+## dp - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -308,7 +303,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## sample_size
+## sample_size - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -320,7 +315,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## Reference_seq
+## Reference_seq - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -332,7 +327,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## Variant_seq
+## Variant_seq - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -344,7 +339,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## nt_name
+## nt_name - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -356,7 +351,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## aa_name
+## aa_name - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -368,7 +363,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## hgvs_nt
+## hgvs_nt - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -380,7 +375,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## hgvs_aa
+## hgvs_aa - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -392,7 +387,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## hgvs_alias
+## hgvs_alias - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -404,7 +399,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## heterozygosity
+## heterozygosity - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -416,7 +411,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## vcf_gene
+## vcf_gene - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -428,7 +423,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## mutation_type
+## mutation_type - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -440,7 +435,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## viral_lineage
+## viral_lineage - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -452,7 +447,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## clade
+## clade - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -464,7 +459,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## multi_aa_name
+## multi_aa_name - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -476,7 +471,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## multiaa_comb_mutation
+## multiaa_comb_mutation - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -488,7 +483,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## alternate_frequency
+## alternate_frequency - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -501,7 +496,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:****
 
 
-## measured_variant_functional_effect
+## measured_variant_functional_effect - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -513,7 +508,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## inferred_variant_functional_effect
+## inferred_variant_functional_effect - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -525,7 +520,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## viral_life_cycle_functional_effect
+## viral_life_cycle_functional_effect - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -537,7 +532,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## author
+## author - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -549,7 +544,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## publication_year
+## publication_year - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -562,7 +557,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:****
 
 
-## DOI
+## DOI - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -574,7 +569,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## PMID
+## PMID - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -586,7 +581,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## URL
+## URL - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -598,7 +593,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## peer_review_status
+## peer_review_status - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -610,7 +605,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## citation
+## citation - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -622,7 +617,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## comb_mutation
+## comb_mutation - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -634,7 +629,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## variant_functional_effect_description
+## variant_functional_effect_description - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -646,7 +641,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## mutation_functional_annotation_resource
+## mutation_functional_annotation_resource - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -658,7 +653,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## functional_annotation_resource
+## functional_annotation_resource - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -670,7 +665,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## curator
+## curator - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -682,7 +677,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## clade_defining
+## clade_defining - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -694,7 +689,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## variant
+## variant - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -706,7 +701,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## variant_type
+## variant_type - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -718,7 +713,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## voi_designation_date
+## voi_designation_date - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -730,7 +725,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## voc_designation_date
+## voc_designation_date - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -742,7 +737,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## vum_designation_date
+## vum_designation_date - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -754,7 +749,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## status
+## status - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -766,7 +761,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## organism
+## organism - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -779,7 +774,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source script:****
 
 
-## reference_accession
+## reference_accession - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -791,7 +786,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## reference_database_name
+## reference_database_name - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -803,7 +798,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## CVX_code
+## CVX_code - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -815,7 +810,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## DrugBank_Accession_Number
+## DrugBank_Accession_Number - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
@@ -827,7 +822,7 @@ _SEE https://github.com/cidgoh/nf-ncov-voc/issues/203 AND https://github.com/cid
 - ****Source file:****
 - ****Source script:****
 
-## Antibody_Registry_ID
+## Antibody_Registry_ID - to do
 
 - ****Required:****
 - ****Standard or custom:**** Custom
