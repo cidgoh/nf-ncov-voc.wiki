@@ -20,7 +20,7 @@ In addition, the `Attributes` column (Column 9) contains several key-value pairs
 ## original_mutation_description 
 _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-voc/issues/205</span>_
 
-- ****Required:**** Optional
+- ****Required:**** Required
 - ****Standard or custom:**** Custom
 - ****Scope:**** Mutation
 - ****Description:**** A sequence datum which describes a mutation.
