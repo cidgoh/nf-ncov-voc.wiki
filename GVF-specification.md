@@ -29,9 +29,8 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Format:**** A single value.
 - ****Examples:**** 
 ``original_mutation_description=H371H;``
-- ****Source file:**** VCF, derived from ``HGVS.c | HGVS.p`` in the `ANN` column computed by SnpEFF. Equivalent to the GVF keys `aa_name` with 'p.' removed, or `nt_name` if `aa_name=n/a`. _(BUG - SHOULD BE FROM FUNCTIONAL ANNOTATION TSV)_
-- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) _(BUG - SHOULD BE FROM [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py))_
-
+- ****Source file:**** VCF, derived from ``HGVS.c | HGVS.p`` in the `ANN` column computed by SnpEFF. Equivalent to the GVF keys `aa_name` with 'p.' removed, or `nt_name` if `aa_name=n/a`.
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) 
 
 ## alias
 
