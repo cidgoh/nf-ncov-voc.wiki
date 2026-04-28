@@ -253,31 +253,31 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source file:**** `mat_pep` in the INFO column of the VCF; originally from [`protein_alias`](#protein_alias) in `assets/virus_geneCoordinates/*/*.json` for records with `type==mature_protein_region_of_CDS`
 - ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep`. Then [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
-## mat_pep_desc - to do
+## mat_pep_desc
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
 - ****Scope:**** Mature peptide regions
 - ****Description:**** Mature Peptide Description
-- ****Valid Values:**** 
+- ****Valid Values:**** `Note` in a GenBank record with `type==mature_protein_region_of_CDS`
 - ****Null Values:**** `n/a`
-- ****Format:**** 
-- ****Example:**** ``mat_pep_desc=n/a;``
-- ****Source file:**** `mat_pep_desc` in the INFO column of the VCF
+- ****Format:**** A freetext string value
+- ****Example:**** ``mat_pep_desc=nsp5A_3CLpro and nsp5B_3CLpro%3B main proteinase (Mpro)%3B mediates cleavages downstream of nsp4. 3D structure of the SARSr-CoV homolog has been determined (Yang et al.%2C 2003)%3B produced by both pp1a and pp1ab;``
+- ****Source file:**** `mat_pep_desc` in the INFO column of the VCF, which is from `Note` in `assets/virus_geneCoordinates/*/*.json` for records with `type==mature_protein_region_of_CDS`, which is from `Note` in the GFF file.
 - ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep_desc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep_desc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 
-## mat_pep_acc - to do
+## mat_pep_acc
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
 - ****Scope:**** Mature peptide regions
 - ****Description:**** Mature Peptide Accession Number
-- ****Valid Values:**** 
+- ****Valid Values:**** `ID` in a GenBank record with `type==mature_protein_region_of_CDS`
 - ****Null Values:**** `n/a`
-- ****Format:**** 
-- ****Example:**** ``mat_pep_acc=n/a;``
-- ****Source file:**** `mat_pep_acc` in the INFO column of the VCF
+- ****Format:**** A string value.
+- ****Example:**** ``mat_pep_acc=id-YP_009724389.1:2764..3263;``
+- ****Source file:**** `mat_pep_acc` in the INFO column of the VCF, which is from `ID` in `assets/virus_geneCoordinates/*/*.json` for records with `type==mature_protein_region_of_CDS`, which is from `ID` in the GFF file.
 - ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep_acc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep_acc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 
