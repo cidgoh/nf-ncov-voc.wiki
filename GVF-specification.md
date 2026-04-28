@@ -212,30 +212,33 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
-## ps_filter - to do
+## ps_filter
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``ps_filter=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** SARS-CoV-2 problematic sites
+- ****Description:**** Masking recommendation (mask or interpret with caution). From EMBL-EBI at [https://github.com/W-L/ProblematicSites_SARS-CoV2/](https://github.com/W-L/ProblematicSites_SARS-CoV2/).
+- ****Valid Values:**** `mask`, `caution`
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value.
+- ****Example:**** ``ps_filter=mask;``
+- ****Source file:**** `ps_filter` in the INFO column of the VCF
+- ****Source script:**** [problematic_sites_tag.py](https://github.com/cidgoh/nf-ncov-voc/blob/master/bin/problematic_sites_tag.py) annotates the INFO column of the VCF with `ps_filter`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `ps_filter` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 
-## ps_exc - to do
+## ps_exc
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``ps_exc=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** SARS-CoV-2 problematic sites
+- ****Description:**** List of reasons for suggested exclusion. From EMBL-EBI at [https://github.com/W-L/ProblematicSites_SARS-CoV2/](https://github.com/W-L/ProblematicSites_SARS-CoV2/).
+- ****Valid Values:**** Any of 13 tags listed at [https://github.com/W-L/ProblematicSites_SARS-CoV2/](https://github.com/W-L/ProblematicSites_SARS-CoV2/).
+- ****Null Values:**** `n/a`
+- ****Format:**** Comma-separated list of string values.
+- ****Example:**** ``ps_exc=highly_ambiguous;``
+- ****Source file:**** `ps_exc` in the INFO column of the VCF
+- ****Source script:**** [problematic_sites_tag.py](https://github.com/cidgoh/nf-ncov-voc/blob/master/bin/problematic_sites_tag.py) annotates the INFO column of the VCF with `ps_exc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `ps_exc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
+
 
 ## mat_pep - to do
 
