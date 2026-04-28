@@ -204,7 +204,8 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Standard or custom:**** Custom
 - ****Scope:**** Gene
 - ****Description:**** The `locus_tag` for a gene in a GenBank record.
-- ****Valid Values:**** `n/a`
+- ****Valid Values:**** The `locus_tag` for a gene in a GenBank record.
+- ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``locus_tag=GU280_gp02;``
 - ****Source file:**** ``locus_tag`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
