@@ -240,41 +240,46 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source script:**** [problematic_sites_tag.py](https://github.com/cidgoh/nf-ncov-voc/blob/master/bin/problematic_sites_tag.py) annotates the INFO column of the VCF with `ps_exc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `ps_exc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 
-## mat_pep - to do
+## mat_pep
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``mat_pep=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Mature peptide regions
+- ****Description:**** Mature Peptide ID
+- ****Valid Values:**** Values are hand-curated and taken from the literature.
+- ****Null Values:**** `n/a`
+- ****Format:**** A string value
+- ****Examples:**** ``mat_pep=HA1;``, ``mat_pep=nsp2;``
+- ****Source file:**** `mat_pep` in the INFO column of the VCF; originally from [`protein_alias`](#protein_alias) in `assets/virus_geneCoordinates/*/*.json` for records with `type==mature_protein_region_of_CDS`
+- ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep`. Then [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 ## mat_pep_desc - to do
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
+- ****Scope:**** Mature peptide regions
+- ****Description:**** Mature Peptide Description
 - ****Valid Values:**** 
+- ****Null Values:**** `n/a`
 - ****Format:**** 
 - ****Example:**** ``mat_pep_desc=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** `mat_pep_desc` in the INFO column of the VCF
+- ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep_desc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep_desc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
+
 
 ## mat_pep_acc - to do
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
+- ****Scope:**** Mature peptide regions
+- ****Description:**** Mature Peptide Accession Number
 - ****Valid Values:**** 
+- ****Null Values:**** `n/a`
 - ****Format:**** 
 - ****Example:**** ``mat_pep_acc=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** `mat_pep_acc` in the INFO column of the VCF
+- ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep_acc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep_acc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
+
 
 ## ro - to do
 
