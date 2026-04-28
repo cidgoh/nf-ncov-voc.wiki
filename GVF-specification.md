@@ -141,7 +141,7 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Examples:**** 
 ``product=ORF1ab polyprotein;protein_alias=ORF1a;``,
 ``product=ORF1ab polyprotein-i;protein_alias=ORF1b,ORF1ab;``
-- ****Source file:**** Protein aliases are hand-curated and stored in virus-specific JSON files like `assets/virus_genomeAnnotation/*/*_key.json`. [gff2json.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/gff2json.py) takes these aliases and adds them to the key ``protein_alias`` in `assets/virus_geneCoordinates/*/*.json`, where [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) draws from. The final GVF only includes `protein_alias` values for JSON records with `type==CDS`.
+- ****Source file:**** Protein aliases are hand-curated and stored in virus-specific JSON files like `assets/virus_genomeAnnotation/*/*_key.json`. [gff2json.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/gff2json.py) takes these aliases and adds them to the key ``protein_alias`` in `assets/virus_geneCoordinates/*/*.json`, where [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) draws from. The final GVF only includes `protein_alias` values for JSON records with `type==CDS`. Note: `protein_alias` values for records with `type==mature_protein_region_of_CDS` are found under [`mat_pep`](#mat_pep) in the GVF.
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
