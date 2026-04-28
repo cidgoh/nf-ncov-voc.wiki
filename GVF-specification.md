@@ -2,7 +2,7 @@
 
 The GVF file produced by nf-ncov-voc follows the standard Genome Variation Format 1.10 specification available at https://github.com/The-Sequence-Ontology/Specifications/blob/master/gvf.md. 
 
-In addition, the `Attributes` column (Column 9) contains several key-value pairs that are custom to the nf-ncov-voc workflow. This page describes all the standard and custom keys found in the `Attributes` column of the output GVF, and what their permissible values are.
+In addition, the `Attributes` column (Column 9) contains 67 key-value pairs, the majority of which are custom to the nf-ncov-voc workflow. This page describes all the standard and custom keys found in the `Attributes` column of the output GVF, and what their permissible values are.
 
 ## ID
 
@@ -115,31 +115,35 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
-## product - to do
+## product
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
 - ****Scope:**** Protein
-- ****Description:****
-- ****Valid Values:**** 
-- ****Null Values:**** _UNDER DEVELOPMENT - TBA_
+- ****Description:**** The protein product in which a mutation is situated.
+- ****Valid Values:**** The protein product from Genbank: the values for ``product`` in a GFF3 file.
+- ****Null Values:**** `n/a`
 - ****Format:**** A string value.
 - ****Example:**** ``product=surface glycoprotein;``
 - ****Source file:**** ``product`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
-## protein_alias - to do
+## protein_alias
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``protein_alias=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Protein
+- ****Description:**** The alternative name or names of the protein a mutation is situated in.
+- ****Valid Values:**** Values are hand-curated and taken from the literature.
+- ****Null Values:**** `n/a`
+- ****Format:**** A string value; multiple values are separated with commas.
+- ****Examples:**** 
+``product=ORF1ab polyprotein;protein_alias=ORF1a;``,
+``product=ORF1ab polyprotein-i;protein_alias=ORF1b,ORF1ab;``
+- ****Source file:**** Protein aliases are hand-curated and stored in virus-specific JSON files like [assets/virus_genomeAnnotation/NC_045512.2/NC_045512.2_key.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_genomeAnnotation/NC_045512.2/NC_045512.2_key.json). `gff2json.py` takes these aliases and adds them to the key ``protein_alias`` in `assets/virus_geneCoordinates/*/*.json`, where `vcf2gvf.py` draws from. The final GVF only includes `protein_alias` values for JSON records with ``type==CDS`.
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
+
 
 ## protein_name
 
@@ -167,16 +171,17 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source file:**** ``protein_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
-## protein_id - to do
+## protein_id
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** Amino acid mutations
+- ****Scope:**** Protein
 - ****Description:**** The RefSeq accession number for the protein a mutation is found in.
-- ****Valid Values:**** - to do
+- ****Valid Values:**** - The protein ID from Genbank: the values for ``protein_id`` in a GFF3 file.
+- ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``protein_id=YP_009724390.1;``
-``protein_symbol`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source file:**** ``protein_id`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
 
@@ -184,26 +189,27 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 
 - ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** Mutations belonging to a mature peptide.
+- ****Scope:**** Mature peptide regions
 - ****Description:**** The RefSeq accession number for a nonstructural protein in ORF1ab (SARS-CoV-2), HA (Influenza A) or a mature peptide in another viral genome.
-- ****Valid Values:**** Any of the `\protein_id` values for ``mat_peptide`` regions, eg. nsps in [ORF1ab](https://www.ncbi.nlm.nih.gov/protein/YP_009724389.1) or the equivalents for another virus.
+- ****Valid Values:**** Any of the `\protein_id` values for ``mat_peptide`` regions in a GFF, eg. nsps in [ORF1ab](https://www.ncbi.nlm.nih.gov/protein/YP_009724389.1) or the equivalents for another virus.
 - ****Null Values:**** `n/a`
 - ****Format:**** A single value.
 - ****Example:**** ``alias_protein_id=YP_009725311.1;``
-- ****Source file:**** ``alias_protein_id`` for nsp records in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json)
+- ****Source file:**** ``protein_id`` for every record in [NC_045512.2.json](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/assets/virus_geneCoordinates/NC_045512.2/NC_045512.2.json) that has a top-level key matching `mat_pep` in the GVF. Only mutations with ``'mat_pep'!='n/a'`` in the GVF are assigned an ``alias_protein_id`` value.
 - ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `add_alias_names()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
 
-## locus_tag - to do
+## locus_tag
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:**** 
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Gene
+- ****Description:**** The `locus_tag` for a gene in a GenBank record.
+- ****Valid Values:**** `n/a`
+- ****Format:**** A single value.
 - ****Example:**** ``locus_tag=GU280_gp02;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** ``locus_tag`` in `assets/virus_geneCoordinates/*/*.json` for records with ``type==CDS``
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `map_pos_to_gene_protein()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py)
+
 
 ## ps_filter - to do
 
