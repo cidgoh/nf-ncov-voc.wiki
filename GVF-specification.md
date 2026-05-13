@@ -281,53 +281,59 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source script:**** [mature_peptide_annotation.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/mature_peptide_annotation.py) annotates the INFO column of the VCF with `mat_pep_acc`. [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py) adds `mat_pep_acc` to the GVF, using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 
-## ro - to do
+## ro
 
-- ****Required:****
+- ****Required:**** Required
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Mutation
+- ****Description:**** Reference allele observation count
+- ****Valid Values:**** An integer i where 0 <= i < total number of sequences
+- ****Null Values:**** No null values are required: there will be an RO value for every mutation.
+- ****Format:**** A single value
 - ****Example:**** ``ro=0;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** VCF: 'unknown' column
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
-## ao - to do
+## ao
 
-- ****Required:****
+- ****Required:**** Required
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Mutation
+- ****Description:**** Alternate allele observation count
+- ****Valid Values:**** An integer i where 1 <= i <= total number of sequences
+- ****Null Values:**** No null values are required: there will be an AO value for every mutation.
+- ****Format:**** A single value
 - ****Example:**** ``ao=5;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** VCF: 'unknown' column
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
-## dp - to do
 
-- ****Required:****
+## dp
+
+- ****Required:**** Required
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Nucleotide position
+- ****Description:**** Read depth, aka depth of coverage. The total number of reads that overlap a position. DP = RO + AO.
+- ****Valid Values:**** An integer i where 1 <= i <= total number of sequences. 
+- ****Null Values:**** No null values are required: there will be a DP value for every mutation.
+- ****Format:**** A single value
 - ****Example:**** ``dp=5;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** VCF: 'unknown' column
+- ****Source script:**** [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `parse_INFO()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
+
 
 ## sample_size - to do
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
 - ****Scope:**** 
 - ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Valid Values:**** Integers > 0
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
 - ****Example:**** ``sample_size=6;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** User-provided TSV file **TO DO: LINK TO EXAMPLE FILE**
+- ****Source script:**** Provided with the `--size_stats` argument in [vcf2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/vcf2gvf.py), using `find_sample_size()` in [functions.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/functions.py).
 
 ## Reference_seq - to do
 
