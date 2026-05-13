@@ -313,7 +313,7 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Required:**** Required
 - ****Standard or custom:**** Custom
 - ****Scope:**** Nucleotide position
-- ****Description:**** Read depth, aka depth of coverage. The total number of reads that overlap a position. DP = RO + AO.
+- ****Description:**** Read depth, aka depth of coverage. The total number of reads that overlap a position.
 - ****Valid Values:**** An integer i where 1 <= i <= total number of sequences. 
 - ****Null Values:**** No null values are required: there will be a DP value for every mutation.
 - ****Format:**** A single value
