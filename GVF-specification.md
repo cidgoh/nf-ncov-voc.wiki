@@ -518,15 +518,17 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 
 ## measured_variant_functional_effect - to do
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``measured_variant_functional_effect=antibody epitope effects;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Amino acid variant functional effects
+- ****Description:**** The functional category of the mutation impact that is directly measured in a research study.
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A semicolon-separated list
+- ****Example:**** ``measured_variant_functional_effect=antibody epitope effects;`` **TO DO: CHANGE EXAMPLE TO ONTOLOGY TERM**
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
+
 
 ## inferred_variant_functional_effect - to do
 
@@ -781,75 +783,83 @@ _Set to be renamed in a future version: SEE https://github.com/cidgoh/nf-ncov-vo
 - ****Source file:****
 - ****Source script:****
 
-## organism - to do
+## organism
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Virus species
+- ****Description:**** The virus being analyzed.
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
 - ****Example:**** ``organism=Severe acute respiratory syndrome coronavirus 2;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
 
 
-## reference_accession - to do
+## reference_accession
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``citation=reference_accession=NC_045512.2;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Virus species
+- ****Description:**** An identifier that specifies an individual sequence record in a public sequence repository.
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
+- ****Example:**** ``reference_accession=NC_045512.2;``
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
 
-## reference_database_name - to do
 
-- ****Required:****
+## reference_database_name
+
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
+- ****Scope:**** Virus species
+- ****Description:**** An identifier of a biological or bioinformatics database.
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
 - ****Example:**** ``reference_database_name=RefSeq;``
-- ****Source file:****
-- ****Source script:****
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
 
-## CVX_code - to do
+## CVX_code
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``CVX_code=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Amino acid variant functional effects
+- ****Description:**** For vaccine-related functional effects: the CVX code for the vaccine, found at https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=cvx
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
+- ****Example:**** ``CVX_code=cvx:519;``
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
 
-## DrugBank_Accession_Number - to do
+## DrugBank_Accession_Number
 
-- ****Required:****
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``DrugBank_Accession_Number=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Amino acid variant functional effects
+- ****Description:**** For drug-related functional effects: the DrugBank Accession Number, found at https://go.drugbank.com/
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
+- ****Example:**** ``DrugBank_Accession_Number=drugbank:DB14761;``
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
 
-## Antibody_Registry_ID - to do
 
-- ****Required:****
+## Antibody_Registry_ID
+
+- ****Required:**** Optional
 - ****Standard or custom:**** Custom
-- ****Scope:**** 
-- ****Description:****
-- ****Valid Values:**** 
-- ****Format:**** 
-- ****Example:**** ``Antibody_Registry_ID=n/a;``
-- ****Source file:****
-- ****Source script:****
+- ****Scope:**** Amino acid variant functional effects
+- ****Description:**** For antibody-related functional effects: the Antibody Registry ID, found at https://www.antibodyregistry.org/
+- ****Valid Values:**** A string value
+- ****Null Values:**** `n/a`
+- ****Format:**** A single value
+- ****Example:**** ``Antibody_Registry_ID=AB_3701232;``
+- ****Source file:**** Functional annotation TSV
+- ****Source script:**** [addfunctions2gvf.py](https://github.com/cidgoh/nf-ncov-voc/blob/flu-mvp/bin/addfunctions2gvf.py)
